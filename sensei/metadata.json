@@ -1,0 +1,6 @@
+{
+  "name": "Sensei",
+  "description": "A brutally focused AI learning buddy that searches the web consensus to find, teach, and quiz you on your goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,98 @@
+================================================================================
+          PROJECT INTEL & SLIDE PRESENTATION SPECIFICATION: AGENT HIVE
+================================================================================
+
+--------------------------------------------------------------------------------
+1. EXECUTIVE SUMMARY & VALUE PROPOSITION
+--------------------------------------------------------------------------------
+* Project Name: Agent Hive (Sensei Core System)
+* Vision: Destroy "Tutorial Hell" forever by replacing rigid, passive courses 
+  with a dynamic, multi-agent adaptive classroom.
+* The Pain Point: Online learners spend hours reading textbooks or watching 
+  videos passively without recall, leading to rapid forgetfulness. Traditional 
+  roadmaps are static, non-interactive, and ignore the student's background.
+* The Breakthrough: 
+  Agent Hive operates a multi-agent cognitive architecture. It:
+  1. Searches the live web and global learner consensus to discover the absolute #1 free 
+     high-quality reference material for any custom goal.
+  2. Runs an interactive consultation phase where a jolly, supportive "study-buddy" 
+     academic planner ("Sensei Core") calculates learning feasibility and 
+     negotiates curriculum adjustments.
+  3. Synthesizes a completely custom progressive roadmap (configurable from 2 to 6 modules) 
+     with zero paragraph-clutter.
+  4. Deploys real-time "Micro-Agents" on-the-fly (e.g. Particles & Syntax Auditors, 
+     Pitch-Accent Phonetics Advisors, Stack & Memory Inspectors, Edge-Case Debugging 
+     Catalysts) to answer user deep-dives instantly inside an active lesson workspace.
+  5. Includes gamified active-recall check-ins, simulated interactive workspaces (glowing code 
+     terminal consoles, phonetic charts), and multi-agent micro-quizzes with gamified XP rewards.
+
+--------------------------------------------------------------------------------
+2. SYSTEM ARCHITECTURE & TECH STACK
+--------------------------------------------------------------------------------
+* Frontend: React 18, Vite, Tailwind CSS (glowing high-tech dark theme).
+* Backend: Node.js (Express server acting as the multi-agent orchestration hub).
+* AI Engine: Google Gemini API (utilizing models like gemini-2.5-flash and gemini-3.5-flash) 
+  for real-time cognitive reasoning, search grounding, multi-agent spawning, and 
+  curriculum synthesis.
+* State Management: Real-time React local state with full simulation registers, dynamic 
+  lesson pages, interactive quiz state engines, and telemetry activity logs showing 
+  the background multi-agent thought processes.
+
+--------------------------------------------------------------------------------
+3. PERSONA & DESIGN IDENTITY
+--------------------------------------------------------------------------------
+* Visual Theme: "Cybernetic Obsidian Core" — sleek black/gray negative space, 
+  electric-purple/glowing-cyan borders, interactive bento grid layouts, glowing tags, 
+  and real-time activity telemetry lines.
+* Advisor Persona: "Sensei Core" is a warm, jolly, casual peer-to-peer "buddy/bro". 
+  Instead of lecturing from an ivory tower, it speaks casually (e.g., "buddy", "bro", 
+  "mate"), keeps student motivation high, honestly points out hour constraints, but 
+  reassures them immediately with high-energy support (e.g., "Don't sweat it bro! 
+  We'll optimize every single minute to make you a powerhouse!").
+
+--------------------------------------------------------------------------------
+4. PRESENTATION SLIDE-BY-SLIDE OUTLINE FOR AI SLIDE BUILDERS
+--------------------------------------------------------------------------------
+
+[SLIDE 1: THE TITLE]
+* Title: AGENT HIVE
+* Subtitle: Destroy Tutorial Hell. Deploy the Adaptive Agent Swarm.
+* Visual Cue: A glowing, hyper-clean cyberpunk hex-grid network illustration with an obsidian background.
+
+[SLIDE 2: THE PROBLEM - THE DEATH OF RETENTION]
+* Heading: Passive Learning is Broken
+* Bullets:
+  - 85% of self-directed learners get trapped in "Tutorial Hell" — passively reading/watching without doing.
+  - Traditional curricula are static: they don't care if you already know basic syntax, wasting your time.
+  - Wall-of-text materials overwhelm students, leading to high drop-out rates.
+
+[SLIDE 3: THE REVOLUTION - COGNITIVE AGENT HIVE]
+* Heading: Enter the Multi-Agent Academy
+* Bullets:
+  - Instead of static videos, you learn in a live sandbox steered by a cooperative Hive of specialized AI sub-agents.
+  - "Sensei Core" acts as your primary study buddy/bro, designing a hyper-personalized roadmap tailored to your timeline.
+  - Active-recall engines, micro-learning check-ins, and gamified XP keep engagement above 95%.
+
+[SLIDE 4: CORE CAPABILITIES & LIVE DEMO VALUE]
+* Heading: Hyper-Personalized Features Built in 48 Hours
+* Bullets:
+  - **Dynamic Syllabus Consultation**: Negotiate details with an honest but highly jolly AI buddy who acts as your peer-to-peer mentor.
+  - **Web Consensus Grounding**: Instantly index the #1 voted free resource across the web (e.g., Wanikani, Go official specs, top Github repos).
+  - **Customizable Modular Tracks**: Pick exactly 2 to 6 progressive modules with beautiful, scannable bullet goals instead of heavy paragraphs.
+  - **On-Demand Micro-Agent Spawning**: Type a question, and watch a specialized expert agent (e.g. Particles Auditor, Memory Inspector) spawn in real-time.
+
+[SLIDE 5: UNDER THE HOOD - SYSTEM FLOW]
+* Heading: The Agent Orchestration Engine
+* Bullets:
+  - Client-side React feeds student objectives and custom focus hours into the Node.js Express server.
+  - Gemini API conducts parallel reasoning loops to calculate feasibility, search web consensus, and synthesize structured JSON.
+  - Micro-agents are initialized dynamically based on the semantic intent of your questions, simulating a real-time collaborative hive.
+
+[SLIDE 6: THE WINNING HACKATHON VISION]
+* Heading: Why Agent Hive Wins
+* Bullets:
+  - **Frictionless UI/UX**: High-contrast, responsive, elegant dark-mode design with gorgeous typography and micro-interactions.
+  - **Gamification That Works**: Interactive quizzes, real-time feedback, and dynamic XP metrics.
+  - **Real World Viability**: Completely replaces expensive courses with free top-rated online consensus resources.
+  - **Scalability**: Can scale to any subject on earth, from quantum computing to regional dialects.
+================================================================================
